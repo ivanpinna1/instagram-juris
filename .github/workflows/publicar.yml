@@ -1,13 +1,15 @@
 name: Publicar no Instagram
 
+# DESLIGADO em 30/11/2026 (decisão do Ivan): sem execução diária e sem disparo ao alterar agenda.json.
+# Só roda se for iniciado à mão em Actions > Publicar no Instagram > Run workflow.
+# Para religar, restaure os gatilhos:
+#   schedule:
+#     - cron: "0 16 * * *"   # 13h de Brasília
+#   push:
+#     branches: [main]
+#     paths: [agenda.json]
 on:
-  schedule:
-    # Brasília (UTC-3): 13h, todos os dias (1 carrossel por dia); pode atrasar alguns minutos
-    - cron: "0 16 * * *"
   workflow_dispatch: {}
-  push:
-    branches: [main]
-    paths: [agenda.json]
 
 permissions:
   contents: write

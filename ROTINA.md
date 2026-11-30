@@ -1,6 +1,8 @@
 # Rotina diária de reposição — posts de jurisprudência (@ivan.pinna)
 
 > **SUSPENSA desde 11/11/2026 (decisão do Ivan):** alcance baixo (20 a 100 contas). Os itens não publicados foram movidos para `agenda_suspensa.json`; `agenda.json` ficou só com o já publicado, e a tarefa agendada foi desligada. Para retomar, devolver os itens para `agenda.json` (ajustando as datas com `fila.py replanejar`) e religar a tarefa.
+>
+> **Desativada em 30/11/2026 (decisão do Ivan):** a tarefa agendada "Reposição dos posts de jurisprudência no Instagram" permanece desligada e a skill do Consultor Jurídico deixou de dispará-la ao fim de "atualize o acervo". Os Reels passaram a ser produzidos um a um, a pedido dele; nada neste arquivo deve ser executado automaticamente.
 
 Esta rotina roda nos dias úteis às 10h23 e também logo após cada "atualize o acervo" do
 Consultor Jurídico (a skill dispara a tarefa agendada), para que a jurisprudência nova seja
